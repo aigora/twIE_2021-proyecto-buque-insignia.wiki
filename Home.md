@@ -10,12 +10,12 @@ A través de esta documentación podrás descubrir el proceso de programación e
 - 1.3. Implementación de las ideas en el código. Versión alfa.
 
 ### 2. [El Modo de Batalla.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.)  
-- 2.1. Inspiración y factibilidad.  
-- 2.2. Implementación dentro del proyecto. Una función más.  
-    - 2.2.1. Función _modoBatalla_.  
-    - 2.2.2. Función _calculoDificultad_.   
-    - 2.2.3. Ataque y vida. Función _ataque_ e impresión de la barra de vida mediante _imprimeVida_.  
-    - 2.2.4. Habilidades: funciones _cpuHabilidad_, _printStats_, _efectoHabilidad_ y _printArrows_.
-- 2.3. Problemas con la aleatoriedad y su solución.  
-- 2.4. Gráficos y miscelánea.  
+- 2.1. [Inspiración y factibilidad.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#21-inspiraci%C3%B3n-y-factibilidad)  
+- 2.2. [Implementación dentro del proyecto. Una función más.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#22-implementaci%C3%B3n-dentro-del-proyecto-una-funci%C3%B3n-m%C3%A1s)  
+    - 2.2.1. [Función _modoBatalla_.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#221-funci%C3%B3n-modobatalla)  
+    - 2.2.2. [Función _calculoDificultad_.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#222-funci%C3%B3n-calculodificultad)   
+    - 2.2.3. [Ataque y vida. Función _ataque_ e impresión de la barra de vida mediante _imprimeVida_.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#223-ataque-y-vida-funci%C3%B3n-ataque-e-impresi%C3%B3n-de-la-barra-de-vida-mediante-imprimevida)  
+    - 2.2.4. [Habilidades: funciones _cpuHabilidad_, _printStats_, _efectoHabilidad_ y _printArrows_.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#224-habilidades-funciones-cpuhabilidad-printstats-efectohabilidad-y-printarrows)
+- 2.3. [Problemas con la aleatoriedad y su solución.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#23-problemas-con-la-aleatoriedad-y-su-soluci%C3%B3n)  
+- 2.4. [Gráficos y miscelánea.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#24-gr%C3%A1ficos-y-miscel%C3%A1nea)  
 
