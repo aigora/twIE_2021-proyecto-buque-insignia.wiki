@@ -1,4 +1,4 @@
-# Proyecto Buque Insignia: Página Principal.
+[3. Jugar](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/3.-Jugar)# Proyecto Buque Insignia: Página Principal.
 Te damos la bienvenida al Proyecto Buque Insignia. Consiste en el clásico juego de barcos y coordenadas, pero con un añadido. Todo programado en C.
 A través de esta documentación podrás descubrir el proceso de programación e implementación de las ideas que el grupo ha ido teniendo, así como una guía de cómo jugar e interactuar con el programa.
 
