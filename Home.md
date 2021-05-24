@@ -19,3 +19,7 @@ A través de esta documentación podrás descubrir el proceso de programación e
 - 2.3. [Problemas con la aleatoriedad y su solución.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#23-problemas-con-la-aleatoriedad-y-su-soluci%C3%B3n)  
 - 2.4. [Gráficos y miscelánea.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#24-gr%C3%A1ficos-y-miscel%C3%A1nea)  
 
+### 3.Jugar
+- 3.1 Primeros pasos: funciones principales y sus fallos.
+- 3.2 Sinterización del código y su mejora con más funciones.
+- 3.3 Últimos detalles y resolución de errores.
