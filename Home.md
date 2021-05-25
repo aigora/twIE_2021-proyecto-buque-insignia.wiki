@@ -19,10 +19,12 @@ A través de esta documentación podrás descubrir el proceso de programación e
     - 2.2.3. [Ataque y vida. Función _ataque_ e impresión de la barra de vida mediante _imprimeVida_.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#223-ataque-y-vida-funci%C3%B3n-ataque-e-impresi%C3%B3n-de-la-barra-de-vida-mediante-imprimevida)  
     - 2.2.4. [Habilidades: funciones _cpuHabilidad_, _printStats_, _efectoHabilidad_ y _printArrows_.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#224-habilidades-funciones-cpuhabilidad-printstats-efectohabilidad-y-printarrows)
 - 2.3. [Problemas con la aleatoriedad y su solución.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#23-problemas-con-la-aleatoriedad-y-su-soluci%C3%B3n)  
-- 2.4. [Gráficos y Comentarios.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#24-gr%C3%A1ficos-y-comentarios)  
-- 2.5. [Programas auxiliares necesarios y su configuración óptima.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#25-programas-auxiliares-necesarios-y-su-configuraci%C3%B3n-%C3%B3ptima)
 
 ### 3. [Jugar](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/3.-Jugar)
 - 3.1. [Primeros pasos: funciones principales y sus fallos.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/3.-Jugar#31-primeros-pasos-funciones-principales-y-sus-fallos)
 - 3.2. [Sinterización del código y su mejora con más funciones.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/3.-Jugar#32-sinterizaci%C3%B3n-del-c%C3%B3digo-y-su-mejora-con-m%C3%A1s-funciones)
 - 3.3. [Últimos detalles y resolución de errores.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/3.-Jugar#33-%C3%9Altimos-detalles-y-resoluci%C3%B3n-de-errores)
+
+### 4. Gráficos, comentarios y programas auxiliares.
+- 2.4. [Gráficos y Comentarios.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#24-gr%C3%A1ficos-y-comentarios)  
+- 2.5. [Programas auxiliares necesarios. Instalación y su configuración óptima.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#25-programas-auxiliares-necesarios-y-su-configuraci%C3%B3n-%C3%B3ptima)
