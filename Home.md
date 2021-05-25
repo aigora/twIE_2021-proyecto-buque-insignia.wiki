@@ -8,6 +8,8 @@ A través de esta documentación podrás descubrir el proceso de programación e
 - 1.1. Objetivos iniciales y su implementación dentro del proyecto.  
 - 1.2. Evolución de las ideas y diagrama de flujo.  
 - 1.3. Implementación de las ideas en el código. Versión alfa.
+- 1.4. Versión beta y progreso del proyecto.
+- 1.5. La recta final. Entrega completa.
 
 ### 2. [El Modo de Batalla.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.)  
 - 2.1. [Inspiración y factibilidad.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#21-inspiraci%C3%B3n-y-factibilidad)  
