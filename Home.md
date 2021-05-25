@@ -17,7 +17,8 @@ A través de esta documentación podrás descubrir el proceso de programación e
     - 2.2.3. [Ataque y vida. Función _ataque_ e impresión de la barra de vida mediante _imprimeVida_.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#223-ataque-y-vida-funci%C3%B3n-ataque-e-impresi%C3%B3n-de-la-barra-de-vida-mediante-imprimevida)  
     - 2.2.4. [Habilidades: funciones _cpuHabilidad_, _printStats_, _efectoHabilidad_ y _printArrows_.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#224-habilidades-funciones-cpuhabilidad-printstats-efectohabilidad-y-printarrows)
 - 2.3. [Problemas con la aleatoriedad y su solución.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#23-problemas-con-la-aleatoriedad-y-su-soluci%C3%B3n)  
-- 2.4. [Gráficos y miscelánea.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#24-gr%C3%A1ficos-y-miscel%C3%A1nea)  
+- 2.4. [Gráficos y Comentarios.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#24-gr%C3%A1ficos-y-miscel%C3%A1nea)  
+- 2.5. [Programas auxiliares necesarios y su configuración óptima.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#25-programas-auxiliares-necesarios-y-su-configuraci%C3%B3n-%C3%B3ptima)
 
 ### 3. [Jugar](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/3.-Jugar)
 - 3.1. [Primeros pasos: funciones principales y sus fallos.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/3.-Jugar#31-primeros-pasos-funciones-principales-y-sus-fallos)
