@@ -25,6 +25,6 @@ A través de esta documentación podrás descubrir el proceso de programación e
 - 3.2. [Sinterización del código y su mejora con más funciones.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/3.-Jugar#32-sinterizaci%C3%B3n-del-c%C3%B3digo-y-su-mejora-con-m%C3%A1s-funciones)
 - 3.3. [Últimos detalles y resolución de errores.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/3.-Jugar#33-%C3%9Altimos-detalles-y-resoluci%C3%B3n-de-errores)
 
-### 4. Gráficos, comentarios y programas auxiliares.
-- 2.4. [Gráficos y Comentarios.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#24-gr%C3%A1ficos-y-comentarios)  
-- 2.5. [Programas auxiliares necesarios. Instalación y su configuración óptima.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/2.-El-Modo-de-Batalla.#25-programas-auxiliares-necesarios-y-su-configuraci%C3%B3n-%C3%B3ptima)
+### 4. [Gráficos, comentarios y programas auxiliares.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/4.-Gr%C3%A1ficos,-comentarios-y-programas-auxiliares.)
+- 2.4. [Gráficos y Comentarios.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/4.-Gr%C3%A1ficos,-comentarios-y-programas-auxiliares.#41-gr%C3%A1ficos-y-comentarios)  
+- 2.5. [Programas auxiliares necesarios. Instalación y su configuración óptima.](https://github.com/aigora/twIE_2021-proyecto-buque-insignia/wiki/4.-Gr%C3%A1ficos,-comentarios-y-programas-auxiliares.#42-programas-auxiliares-necesarios-instalaci%C3%B3n-y-su-configuraci%C3%B3n-%C3%B3ptima)
